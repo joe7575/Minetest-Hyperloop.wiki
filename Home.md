@@ -9,7 +9,7 @@ To build a first route with 2 station, craft and place two Hyperloop Station Cor
 
 To active the station for the first trip:
 - Give both stations a unique name by right-clicking on the Hyperloop Junction Block (below the seat)
-- Craft and place Booking Machines nearby both station. The Booking Machine has to get the same station name as the Junction block.
+- Craft and place Booking Machines nearby both stations. The Booking Machine has to get the same station name as the Junction block.
 That's it for now.
 
 
