@@ -15,7 +15,7 @@ The station door is always directed to the player.
 
 [[/images/station_formspec.png|formspec]]
 
-After the station is build, place the Booking Machine somewhere near the station (wall of ground mounted)
+After the station is build, place the Booking Machine somewhere near the station (wall or ground mounted)
 and enter the station name and some informational description into the Booking Machine form.
 
 [[/images/booking_sign.png|booking]]
@@ -35,9 +35,9 @@ In addition the the Hyperloop network the mod provides Elevator cars and Shafts 
 
 
 ## Station Book
-[[/images/book.png|book]]
 The Station Book is useful to find the next station or Junction or the find a broken tube line.
 The Station Book can be used as tool.  
+[[/images/book.png|book]]  
 With the left mouse button, up to 24 Station and Junction blocks in the neighborhood are shown.  
 With the right mouse button. only the Station and Junction blocks are shown which are connected to the next station.  
 
@@ -53,8 +53,8 @@ The Station Book shows:
 
 
 ## Crowbar
-[[/images/crowbar.png|crowbar]]
-The Crowbar can be used to repair and break Tube lines. The break Tube lines 'hyperloop' privs are needed.
+The Crowbar can be used to repair and break Tube lines. The break Tube lines 'hyperloop' privs are needed.  
+[[/images/crowbar.png|crowbar]]  
 * With the left mouse button, the selected and normally unbreakable Tube block can be removed.
 * With the right mouse button, the selected tube line will be repaired. This is useful if tubes are placed by means of WorldEdit.
 
@@ -70,3 +70,4 @@ The Crowbar can be used to repair and break Tube lines. The break Tube lines 'hy
 
 ## Configuration
 
+tbd...
