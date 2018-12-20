@@ -5,6 +5,7 @@ Hyperloop is a traveling mod for a lag-free and fast traveling.
 [[/images/screenshot.png|screenshot]]
 
 The player has to build stations and connect them by means of Hyperloop tubes.
+There is an admin tool available to crack tube lines.
 
 
 ## Hyperloop Network
@@ -27,6 +28,7 @@ To build large networks with many stations, Junction blocks are useful.
 [[/images/junction.png|junction]]
 
 Junction blocks allow up to 6 tube connections (one in each direction).
+But each junction/station can be reached from each point in the network within one trip.
 
 
 ### WiFi Blocks
