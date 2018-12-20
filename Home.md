@@ -38,6 +38,19 @@ Two WiFi blocks can be paired by entering the same channel name into both WiFi b
 Please note that for the pairing both WiFi blocks have been connected to tubes, otherwise no block menu will be available.
 
 
+### Pillar
+The Pillar block has no special meaning. It is useful to be able to build more realistic looking viaducts.
+
+[[/images/pillar.png|pillar]]
+
+
+### Waypoint
+The waypoint can be used to mark the destination and therefore, reach the target easier when building underground tubes.
+The waypoint is only visible by the player, who placed the Waypoint plate.
+
+[[/images/waypoint.png|waypoint]]
+
+
 ## Elevators
 In addition the the Hyperloop network the mod provides Elevator cars and Shafts to build lifts.
 
@@ -81,7 +94,7 @@ The Crowbar can be used to repair and break Tube lines. The break Tube lines 'hy
 * To allow branching also later, connection blocks should be placed every few hundred nodes.
 * The maximum tube length without Junctions/Stations is 1000 nodes.
 * Elevator Shafts and Hyperloop Tubes have different meanings and therefore can not be used alternatively.
-* 
+* The Hyperloop is much faster than the Elevator. If building in all directions is enabled, use the Hyperloop to overcome large differences in height. 
 
 ## Configuration
 
