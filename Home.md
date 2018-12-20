@@ -21,18 +21,29 @@ and enter the station name and some informational description into the Booking M
 [[/images/booking_sign.png|booking]]
 
 
-To build larger networks, Junction blocks are used.
+### Junction Blocks
+To build large networks with many stations, Junction blocks are useful.
 
 [[/images/junction.png|junction]]
 
-Junction blocks allow up to 6 forks (one in each direction).
+Junction blocks allow up to 6 tube connections (one in each direction).
+
+
+### WiFi Blocks
+If enabled, WiFi blocks can be used to build connections even over large distances without building a tube.
+[[/images/wifi.png|wifi]]
+Two WiFi blocks can be paired by entering the same channel name into both WiFi block menus.
+Please note that for the pairing both WiFi blocks have been connected to tubes, otherwise no block menu will be available.
 
 
 ## Elevators
 In addition the the Hyperloop network the mod provides Elevator cars and Shafts to build lifts.
 [[/images/elevator.png|elevator]]  [[/images/shaft.png|shaft]]
+Depending on the configuration "free tube placement enabled", elevators can be build in all directions
+or only in vertical direction.
+Please note that even if the shafts can be built in all directions, the cars must only be connected to the shafts on the top and bottom.
 
-
+[[/images/elevator2.png|elevator]]
 
 ## Station Book
 The Station Book is useful to find the next station or Junction or the find a broken tube line.
