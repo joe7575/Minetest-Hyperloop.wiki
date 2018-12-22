@@ -100,6 +100,7 @@ The Crowbar can be used to repair and break Tube lines. The break Tube lines 'hy
 
 ## Configuration
 
-* "WiFi block enabled" - To enable to crafting and usage of WiFi blocks
+* "WiFi block enabled" - To enable the usage of WiFi blocks
+* "WiFi block crafting enabled" - To enable the crafting of WiFi blocks
 * "free tube placement enabled" - If enabled Hyperloop Tubes and Elevator Shafts can be build in all directions.  
   When this option is disabled, Hyperloop tubes can only be built in the horizontal direction and elevator shafts in the vertical direction.
