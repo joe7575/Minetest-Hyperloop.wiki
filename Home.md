@@ -98,9 +98,3 @@ The Crowbar can be used to repair and break Tube lines. The break Tube lines 'hy
 * Elevator Shafts and Hyperloop Tubes have different meanings and therefore can not be used alternatively.
 * The Hyperloop is much faster than the Elevator. If building in all directions is enabled, use the Hyperloop to overcome large differences in height. 
 
-## Configuration
-
-* "WiFi block enabled" - To enable the usage of WiFi blocks
-* "WiFi block crafting enabled" - To enable the crafting of WiFi blocks
-* "free tube placement enabled" - If enabled Hyperloop Tubes and Elevator Shafts can be build in all directions.  
-  When this option is disabled, Hyperloop tubes can only be built in the horizontal direction and elevator shafts in the vertical direction.
